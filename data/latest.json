@@ -1,38 +1,38 @@
 {
   "source": "tickertape",
-  "value": 65.41,
+  "value": 61.27,
   "zone": "Greed",
-  "ts": "2026-12-02T04:54:08+00:00",
-  "source_date": "2026-12-02T04:54:00.667Z",
-  "raw": 59.96,
-  "nifty": 25615.3,
-  "vix": -16.18,
-  "fii": -85117,
+  "ts": "2026-12-11T09:25:47+00:00",
+  "source_date": "2026-12-11T09:24:00.592Z",
+  "raw": 58.64,
+  "nifty": 25936.55,
+  "vix": -14.93,
+  "fii": -84703,
   "comparisons": [
     {
       "label": "Yesterday",
-      "value": 69.82,
-      "zone": "Greed",
-      "date": "2026-12-01T00:00:00.000Z"
+      "value": 70.57,
+      "zone": "Extreme Greed",
+      "date": "2026-12-10T00:00:00.000Z"
     },
     {
       "label": "Last week",
-      "value": 59.93,
-      "zone": "Greed",
-      "date": "2026-11-25T00:00:00.000Z"
+      "value": 74.66,
+      "zone": "Extreme Greed",
+      "date": "2026-12-04T00:00:00.000Z"
     },
     {
       "label": "Last month",
-      "value": 50.4,
-      "zone": "Greed",
-      "date": "2026-10-30T00:00:00.000Z"
+      "value": 77.5,
+      "zone": "Extreme Greed",
+      "date": "2026-11-09T00:00:00.000Z"
     },
     {
       "label": "Last year",
-      "value": 37.76,
-      "zone": "Fear",
-      "date": "2025-11-25T00:00:00.000Z"
+      "value": 63.33,
+      "zone": "Greed",
+      "date": "2025-12-04T00:00:00.000Z"
     }
   ],
-  "summary": "Market Mood Index at 65.4 signals greed—well above last year's 38 and last month's 50, yet easing from yesterday's 70, alongside a 16% VIX drop indicating cooling volatility."
+  "summary": "MMI cooled to 61.3 from 71 yesterday and 78 last month, with Nifty at 25,936 and India VIX down 14.93."
 }
